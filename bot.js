@@ -1,16 +1,10 @@
 ‎// --- CONFIGURATION ---
 ‎const REMOTE_PIN_URL = "PASTEBIN_RAW_URL_YAHAN_DALEIN"; // Apna Raw Link Yahan Dalein
-‎let VALID_PIN = ""; 
+‎let VALID_PIN = "00786"; 
 ‎let isAuthenticated = false;
 ‎let refreshTimer = null;
 ‎
-‎// Remote PIN Fetch Karna
-‎fetch(REMOTE_PIN_URL)
-‎    .then(response => response.text())
-‎    .then(data => {
-‎        VALID_PIN = data.trim();
-‎        console.log("Remote PIN Loaded");
-‎    });
+
 ‎
 ‎// --- UI PANEL ---
 ‎const panel = document.createElement('div');
